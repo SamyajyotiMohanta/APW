@@ -1,0 +1,16 @@
+Copyright (c) 2026 Samyajyoti Mohanta. All rights reserved.
+
+Win App Packaging Workbench (APW)
+
+DISCLAIMER OF WARRANTY AND LIABILITY:
+This software is provided "AS IS", without warranty of any kind, express or implied,
+including but not limited to the warranties of merchantability, fitness for a
+particular purpose, and non-infringement. In no event shall the author or copyright
+holder be liable for any claim, damages, or other liability arising from, out of,
+or in connection with the software or the use of third-party packaging utilities.
+
+TRADEMARK NOTICE:
+Windows, Microsoft Intune, Microsoft Endpoint Configuration Manager (SCCM/MECM),
+and Orca are trademarks of Microsoft Corporation. Win App Packaging Workbench is an
+independent utility and is not affiliated with, endorsed by, or sponsored by Microsoft
+Corporation or any third-party software vendor.

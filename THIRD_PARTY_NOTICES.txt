@@ -1,0 +1,41 @@
+Win App Packaging Workbench (APW) - Third-Party Notices
+
+APW uses or may be distributed alongside the components listed below. Each component
+remains subject to its own license and terms. This summary is informational and is
+not a substitute for the applicable license texts. Review the exact versions and
+license obligations before distributing a public build.
+
+APW runtime dependencies (versions currently used to build APW):
+- Python 3.15.2 - Python Software Foundation License. The build stages the Python
+  license at licenses/Python-LICENSE.txt.
+- Qt for Python (PySide6 6.12.1) and Shiboken - Package metadata declares
+  LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only. Confirm the license option and
+  obligations that apply to the distributed build; include the complete applicable
+  license text and comply with its terms.
+  https://doc.qt.io/qtforpython-6/licenses.html
+- Pillow 13.0.0 - MIT-CMU license. The build stages its package license at
+  licenses/Pillow-LICENSE.txt.
+  https://github.com/python-pillow/Pillow
+- ReportLab 5.1.3 - BSD-style license. The build stages its package license at
+  licenses/ReportLab-LICENSE.txt and preserves the ReportLab font license files.
+  https://www.reportlab.com/dev/license/
+- charset-normalizer 3.5.3 - MIT license. The build stages its package license at
+  licenses/charset-normalizer-LICENSE.txt.
+  https://github.com/jawah/charset_normalizer
+
+Optional external utilities:
+- Regshot 1.9.0 - Reported as LGPL-2.0. Verify the exact binary's license and include
+  its complete license text and any required source or source offer for that version.
+  https://sourceforge.net/projects/regshot/
+- Driver Store Explorer (RAPR) 1.0.75 - GPL-2.0. Public distribution requires compliance
+  with the applicable GPL terms, including providing the corresponding source or
+  another GPL-compliant source offer and the complete license text for the exact
+  distributed version.
+  https://github.com/lostindark/DriverStoreExplorer
+- Microsoft Win32 Content Prep Tool (IntuneWinAppUtil.exe) and ServiceUI64.exe are
+  Microsoft utilities subject to Microsoft's terms. Public builds/installers exclude
+  these binaries; users must obtain them from an authorized source.
+
+Build tools such as PyInstaller are used to produce APW but are not listed as APW
+runtime dependencies unless separately redistributed. Keep and provide each bundled
+component's required license notices when distributing the application.
